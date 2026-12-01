@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="MedNova: see the whole day, not just the visit. A smartwatch, a patient app and a portal for the care team, with the portal's symptom timeline and the app's medicines screen">
+  <img src="assets/banner-light.png" alt="MedNova: Parkinson's symptoms, tracked through the whole day. A smartwatch, a patient app and a portal for the care team, with the portal's symptom timeline and the app's medicines screen">
 </picture>
 
 <p align="center">
